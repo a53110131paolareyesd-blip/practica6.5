@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title></title>
+  </head>
+  <body>
+    
+    <h1>
+    
+    </h1>
+    <h2>
+   
+    </h2>
+<h3>
+
+</h3>
+<a href="documento sin titulo.docx" download>dar clic aqui</a>
+<script>
+  ver pasword=prompt("ingrese la contraseña");
+
+if(paswoerd === null) {
+   alert("operacion cancelada")
+ } else if (pasword === turn458){
+      alert("Acceso permitido");
+ }else{
+     alert("Acceso denegado");
+     window.location.href = "https:/www.ejemplo.com/acceso-denagado.html";
+  }
+
+</script>
+
+  
+     
+  </body>
+  </html>
